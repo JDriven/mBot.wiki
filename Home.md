@@ -1,5 +1,8 @@
-Welcome to the mBot wiki!
+Code maken op basis van default firmware,
+helper methods behouden
+main code die volgende sensoren laat zien:
+ dinstance sensor uitlezen
+ line follow uitlezen
+ motor aansturen
 
-Here are some instructions how to use this software:
-[Some simple instructions](https://github.com/Makeblock-official/mBot/wiki/My-first-program-to-control-my-mBot)
-
+Printen naar serieel
